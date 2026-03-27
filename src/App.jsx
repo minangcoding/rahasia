@@ -46,7 +46,7 @@ const App = () => {
           className="text-[10px] md:text-xs font-mono text-slate-500 border border-slate-800 px-3 py-1 rounded-full bg-slate-900/50 flex items-center gap-2"
         >
           <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
-          STABLE RELEASE
+          Bahagia Selalu
         </motion.div>
       </nav>
 
@@ -72,7 +72,7 @@ const App = () => {
             
             <p className="text-slate-400 text-lg mb-10 max-w-lg leading-relaxed font-light">
               Kepada <span className="text-white font-bold tracking-wide">Bu Jati & Suami</span>, <br />
-              Semoga cinta kalian seperti algoritma rekursif: tak pernah berhenti memberikan kebahagiaan tanpa akhir. 
+              Barakallahu lakuma wa baraka 'alaikuma wa jama'a bainakuma fii khair. Selamat menempuh hidup baru, Ibu Jati & Suami. Semoga Allah SWT senantiasa melimpahkan rahmat-Nya, menjadikan keluarga yang sakinah, mawaddah, wa rahmah, serta penuh keberkahan hingga ke Jannah. 
             </p>
 
             {/* Code Card */}
@@ -117,7 +117,7 @@ const App = () => {
           >
             <div className="relative z-10 rounded-3xl overflow-hidden border-8 border-white/5 shadow-[0_0_50px_rgba(0,0,0,0.5)] aspect-[4/5] group">
               <img 
-                src="/public/bu_jati.jpeg" 
+                src="/bu_jati.jpeg" 
                 alt="Wedding" 
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
               />
